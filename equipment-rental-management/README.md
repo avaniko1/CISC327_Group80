@@ -71,13 +71,16 @@ Prerequisites
 
 
 Build Docker Image
+
 Run: docker build -t cisc327-a4 . 
 
 Run Application
+
 Run: docker run --rm -p 5000:5000 cisc327-a4
 - Access the application on port 5000 through http://localhost:5000
 
 Stop Container
+
 Press: Crtl + C
 
 Running E2E Tests
@@ -85,6 +88,7 @@ In a second terminal:
 1. Ensure setup is completed and virtual environment is activated.
 
 2. Run E2E Tests
+
 Run: python -m pytest tests/e2e -v --headed.
 
 
